@@ -1,0 +1,12 @@
+{
+    "name": "aof-mod",
+    "version": "0.1.0",
+    "description": "Pane listing the AOF subagents ledger with task status; click a task to see its sub_agents_memory details",
+    "types": "./types/index.d.ts",
+    "author": {
+        "name": "Fabien Vives",
+        "url": "https://github.com/vsfa"
+    },
+    "repository": "https://github.com/vsfa/aof_mod",
+    "license": "MIT"
+}
