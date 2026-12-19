@@ -1,0 +1,14 @@
+{
+  "name": "vsfa-marketplace",
+  "description": "Plugins by Fabien Vives",
+  "owner": {
+    "name": "Fabien Vives"
+  },
+  "plugins": [
+    {
+      "name": "aof-mod",
+      "source": "./plugins/aof_mod",
+      "description": "A Claude Code mod that provides visibility for the Agentic Orchestrator Framework (AOF)"
+    }
+  ]
+}
