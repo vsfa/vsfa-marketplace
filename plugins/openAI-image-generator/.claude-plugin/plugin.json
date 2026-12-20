@@ -1,0 +1,11 @@
+{
+    "name": "openai-image-generator",
+    "version": "1.0.0",
+    "description": "Generates images using OpenAI's gpt-image-1.5 model and saves them to disk",
+    "author": {
+        "name": "Fabien Vives",
+        "url": "https://github.com/vsfa"
+    },
+    "repository": "https://github.com/vsfa/vsfa-marketplace/tree/main/plugins/openAI-image-generator",
+    "license": "MIT"
+}

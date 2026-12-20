@@ -9,6 +9,11 @@
       "name": "aof-mod",
       "source": "./plugins/aof_mod",
       "description": "A Claude Code mod that provides visibility for the Agentic Orchestrator Framework (AOF)"
+    },
+    {
+      "name": "openai-image-generator",
+      "source": "./plugins/openAI-image-generator",
+      "description": "A Claude Code skill that gives Claude Code the ability to generate images using GPT image 1.5. Note you need your own OPENAI_API_KEY set as an environment variable."
     }
   ]
 }
