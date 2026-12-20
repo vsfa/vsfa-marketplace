@@ -6,6 +6,7 @@ The mod works when working on a session using the [Agent Orchestrator Framework]
 
 ## Install
 To install this plugin make sure you have the marketplace added to Claude Code:
+
 `claude plugin marketplace add vsfa/vsfa-marketplace`
 
 then add the plugin:
